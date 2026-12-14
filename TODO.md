@@ -22,8 +22,8 @@
 | Étudiant 2 : numéro étudiant | ETU004821 |
 | Étudiant 2 : user Git | anjamahefa67 |
 | SGBD choisi (MySQL ou PostgreSQL) | MySQL|
-| Lien du dépôt Git | |
-| Date de dernière mise à jour | |
+| Lien du dépôt Git | https://github.com/mikajy-999/prepa-20261214-ETU004674-ETU004821 |
+| Date de dernière mise à jour |  14 dec |
 
 ## Avancement global
 
