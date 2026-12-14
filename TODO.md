@@ -49,8 +49,8 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
-| [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Répartition des tâches entre les deux membres du binôme | | À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 
 ## 1. Conception de la base de données
 
@@ -58,8 +58,8 @@
 |---|---|---|---|---|
 | [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
 | [x] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
+| [x] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
 | [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
