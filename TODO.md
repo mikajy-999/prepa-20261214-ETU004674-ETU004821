@@ -21,7 +21,7 @@
 | Étudiant 2 : nom, prénom | RAKOTOVAO Anjamahefa |
 | Étudiant 2 : numéro étudiant | ETU004821 |
 | Étudiant 2 : user Git | anjamahefa67 |
-| SGBD choisi (MySQL ou PostgreSQL) | Mysql|
+| SGBD choisi (MySQL ou PostgreSQL) | MySQL|
 | Lien du dépôt Git | |
 | Date de dernière mise à jour | |
 
